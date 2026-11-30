@@ -1,0 +1,23 @@
+#include <iostream>
+bool perfect(unsigned n) {
+if (n<2){return false;}
+int sum=0;
+for(int i{1 };i<n;i++){
+if(n%i==0){
+sum+=i;
+}
+}
+if(sum=n){
+return true;
+}else{return false;}
+int main() {
+for (unsigned i = 1; i < 1000; ++i) {
+if (perfect(i)) {
+std::cout << i <<
+" = 1";
+for(int t=2;t<i;t++){
+if(i%t==0){cout<<'+'<<t;}
+std::cout << std::endl;
+}
+}
+}
